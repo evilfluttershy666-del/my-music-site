@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>My Music</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f8e1ff, #e0ccff);
+    color: #4b0082;
+    text-align: center;
+}
+
+header {
+    padding: 50px;
+    font-size: 40px;
+    font-weight: bold;
+    background: rgba(255,255,255,0.3);
+    backdrop-filter: blur(10px);
+}
+
+.track {
+    margin: 30px auto;
+    padding: 20px;
+    width: 300px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.8);
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    background: #d48cff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #b266ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>✨ I ROCKER CHICK ✨</header>
+
+<div class="track">
+    <h2>Трек 1</h2>
+    <audio controls>
+        <source src="track1.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<div class="track">
+    <h2>Трек 2</h2>
+    <audio controls>
+        <source src="Cracked in Your Hands.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+<button onclick="alert('Скоро больше треков!')">💎 Ещё</button>
+
+</body>
+</html>
